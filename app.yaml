@@ -1,0 +1,13 @@
+command:
+  - uvicorn
+  - app:app
+  - --workers
+  - "4"
+env:
+  - name: WAREHOUSE_ID
+    value: "<your-warehouse-id>"
+resources:
+  - name: sql-warehouse
+    sql_warehouse:
+      id: "<your-warehouse-id>"
+      permission: CAN_USE

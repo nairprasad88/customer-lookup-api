@@ -1,0 +1,20 @@
+# Application Configuration
+# Modify these values to customize the API behavior
+# Note: warehouse_id is configured in app.yaml (env + resources)
+
+# Query configuration
+catalog: "paranoid_classic_catalog"
+schema: "droid"
+table: "customer"
+
+# Column mappings
+customer_key_column: "c_custkey"
+columns:
+  - "c_custkey"
+  - "c_name"
+  - "c_address"
+
+# API settings
+api_title: "Customer Lookup API"
+api_version: "1.0.0"
+api_description: "REST API for querying customer data from Databricks SQL Warehouse"
